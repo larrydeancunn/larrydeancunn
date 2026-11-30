@@ -8,4 +8,4 @@ Skills demonstrated: policy review, lining policy sections up with a control cat
 
 Completed as part of the Google Cloud Cybersecurity Certificate (Coursera).
 
-Completed work: to be added
+Completed work: The notes flag six sections of the risk management policy as out of line with NIST SP 800-53. Each section has a short recommended change and a short reason covering how the change strengthens security and what harm it is meant to avoid.

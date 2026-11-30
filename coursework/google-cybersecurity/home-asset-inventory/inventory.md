@@ -1,6 +1,6 @@
 # Home asset inventory
 
-Reading copy of [home-asset-inventory.xlsx](home-asset-inventory.xlsx). Empty rows in the spreadsheet are omitted here.
+Reading copy of [home-asset-inventory.xlsx](home-asset-inventory.xlsx). The completed sheet lists these three assets.
 
 | ID | Asset | Network access | Owner | Location | Notes | Sensitivity |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,5 +16,3 @@ Reading copy of [home-asset-inventory.xlsx](home-asset-inventory.xlsx). Empty ro
 | Confidential | Limited to specific users |
 | Internal-only | Users on-premises |
 | Public | Anyone |
-
-Rows 4.0, 5.0, and 6.0 are present and blank aside from those IDs.

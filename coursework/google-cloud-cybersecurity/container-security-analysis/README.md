@@ -10,4 +10,4 @@ Skills demonstrated: reading a container configuration, relating a finding to a 
 
 Completed as part of the Google Cloud Cybersecurity Certificate (Coursera).
 
-Completed work: to be added
+Completed work: The checklist marks two practices as already in place: the image comes from a trusted source, and the image was scanned for vulnerabilities. Two practices are still open: patch the kernel-level vulnerability, and apply role-based access control together with least privilege. Each item includes a sentence or two on the configuration and how the practice addresses it.

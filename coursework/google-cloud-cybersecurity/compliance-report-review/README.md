@@ -8,4 +8,4 @@ Skills demonstrated: reading a control-family report, separating real gaps from 
 
 Completed as part of the Google Cloud Cybersecurity Certificate (Coursera).
 
-Completed work: to be added
+Completed work: The notes name four ineffective controls — CA-3, SC-7, IA-2, and AC-6 — arranged so the highest severity comes first. Each note records the severity, the affected cloud resources (a virtual machine or a user account are the kinds of resources described), and a short recommendation for putting that control in place.

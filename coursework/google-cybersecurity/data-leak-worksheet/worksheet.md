@@ -29,13 +29,11 @@ NIST developed SP 800-53 to provide businesses with a customizable information p
 | Discussion | Processes, user accounts, and roles should be enforced as necessary to achieve least privilege. The intention is to prevent a user from operating at privilege levels higher than what is necessary to accomplish business objectives. |
 | Control enhancements | Restrict access to sensitive resources based on user role. Automatically revoke access to information after a period of time. Keep activity logs of provisioned user accounts. Regularly audit user privileges. |
 
-## Analysis rows
+## Analysis
 
-These rows are still the prompts printed on the worksheet:
-
-| Row | Prompt in the file |
+| Row | Answer |
 | --- | --- |
-| Issue(s) | What factors contributed to the information leak? |
-| Review | What does NIST SP 800-53: AC-6 address? |
-| Recommendation(s) | How might the principle of least privilege be improved at the company? |
-| Justification | How might these improvements address the issues? |
+| Issue(s) | Access to the internal folder was not limited to the sales team and the manager. The business partner should not have been able to share the material on social media. |
+| Review | NIST SP 800-53 AC-6 addresses how an organization can protect data privacy by implementing least privilege, and it suggests enhancements that make least privilege more effective. |
+| Recommendation(s) | Restrict access to sensitive resources based on user role. Regularly audit user privileges. |
+| Justification | Data leaks can be limited if links to internal files are restricted to employees. Regular audits of access to team files, by managers and security teams, would also limit how widely sensitive information is exposed. |

@@ -1,6 +1,6 @@
 # Google Cloud Cybersecurity Certificate
 
-Six labs completed by following the course activities. The activity instruction PDFs are not in this repository. Each folder says what the lab asked for, the course scenario, and the tools or frameworks the activity used. The finished worksheets themselves are not uploaded yet.
+Labs from the Google Cloud Cybersecurity Certificate (Coursera). The activity instruction PDFs are not in this repository. Each folder says what the lab asked for and, where a completed exemplar was provided, summarizes that completed work in short form.
 
 Cymbal Bank and Cymbal Retail are course scenarios.
 
@@ -12,3 +12,5 @@ Cymbal Bank and Cymbal Retail are course scenarios.
 | [Infrastructure as code with Terraform](iac-with-terraform/) | Terraform review for a Compute Engine instance and network |
 | [Compliance report review](compliance-report-review/) | NIST SP 800-53 gaps on cloud resources |
 | [Risk management policy update](risk-management-policy/) | Hybrid-cloud risk policy against NIST SP 800-53 |
+| [Update your resume](update-your-resume/) | Generic cloud-security resume practice; no personal details |
+| [Prepare for your job search](prepare-for-your-job-search/) | Mapping skills to entry-level roles; no employers or job ads |

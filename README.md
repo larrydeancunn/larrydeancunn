@@ -64,6 +64,8 @@ Course write-ups below use the certificate programs' scenarios. Companies named 
 - [Infrastructure as code with Terraform](coursework/google-cloud-cybersecurity/iac-with-terraform/)
 - [Compliance report review](coursework/google-cloud-cybersecurity/compliance-report-review/)
 - [Risk management policy update](coursework/google-cloud-cybersecurity/risk-management-policy/)
+- [Update your resume](coursework/google-cloud-cybersecurity/update-your-resume/)
+- [Prepare for your job search](coursework/google-cloud-cybersecurity/prepare-for-your-job-search/)
 
 ### Threat intelligence
 

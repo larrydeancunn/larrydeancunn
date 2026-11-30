@@ -1,18 +1,18 @@
 # PASTA materials
 
-Reading copy of the worksheet and of the text on the two slides. The stage rows are the prompts printed in the worksheet.
+Reading copy of the worksheet answers and of the text on the two slides. The sneaker company is a course scenario.
 
 ## Worksheet stages
 
-| Stage | Prompt in the file (sneaker company) |
+| Stage | Completed notes |
 | --- | --- |
-| I. Define business and security objectives | Make 2–3 notes of specific business requirements that will be analyzed. Will the app process transactions? Does it do a lot of back-end processing? Are there industry regulations that need to be considered? |
-| II. Define the technical scope | Technologies listed: API, PKI, AES, SHA-256, SQL. Write 2–3 sentences (40–60 words) that describe why you choose to prioritize that technology over the others. |
+| I. Define business and security objectives | Users can create member profiles in the app or by connecting external accounts. The app must process financial transactions. The app should comply with PCI DSS. |
+| II. Define the technical scope | Technologies: API, PKI, AES, SHA-256, and SQL. APIs are prioritized because they move data among customers, partners, and employees and carry a lot of sensitive data while connecting those users and systems. Which APIs are in use still has to be considered before one technology is ranked above another. The larger attack surface makes them easier to expose. |
 | III. Decompose application | Sample data flow diagram |
-| IV. Threat analysis | List 2 types of threats in the PASTA worksheet that are risks to the information being handled by the application. What are the internal threats? What are the external threats? |
-| V. Vulnerability analysis | List 2 vulnerabilities in the PASTA worksheet that could be exploited. Could there be things wrong with the codebase? Could there be weaknesses in the database? Could there be flaws in the network? |
+| IV. Threat analysis | Injection. Session hijacking. |
+| V. Vulnerability analysis | Lack of prepared statements. Broken API token. |
 | VI. Attack modeling | Sample attack tree diagram |
-| VII. Risk analysis and impact | List 4 security controls that you've learned about that can reduce risk. |
+| VII. Risk analysis and impact | SHA-256, incident response procedures, password policy, and least privilege. |
 
 ## Sample attack tree
 

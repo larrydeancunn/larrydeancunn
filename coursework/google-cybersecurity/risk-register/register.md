@@ -1,6 +1,6 @@
 # Risk register
 
-Reading copy of [risk-register.docx](risk-register.docx). Wording follows that file. The bank is a course scenario. Likelihood and severity cells are empty in the source.
+Reading copy of [risk-register.docx](risk-register.docx), with the course completed scores. The bank is a course scenario. Priority is likelihood times severity.
 
 ## Operational environment
 
@@ -17,13 +17,13 @@ The bank is located in a coastal area with low crime rates. Many people and syst
 
 | Asset | Risk(s) | Description | Likelihood | Severity | Priority |
 | --- | --- | --- | --- | --- | --- |
-| Funds | Business email compromise | An employee is tricked into sharing confidential information. |  |  |  |
-| Funds | Compromised user database | Customer data is poorly encrypted. |  |  |  |
-| Funds | Financial records leak | A database server of backed up data is publicly accessible. |  |  |  |
-| Funds | Theft | The bank's safe is left unlocked. |  |  |  |
-| Funds | Supply chain disruption | Delivery delays due to natural disasters. |  |  |  |
+| Funds | Business email compromise | An employee is tricked into sharing confidential information. | 2 | 2 | 4 |
+| Funds | Compromised user database | Customer data is poorly encrypted. | 2 | 3 | 6 |
+| Funds | Financial records leak | A database server of backed up data is publicly accessible. | 3 | 3 | 9 |
+| Funds | Theft | The bank's safe is left unlocked. | 1 | 3 | 3 |
+| Funds | Supply chain disruption | Delivery delays due to natural disasters. | 1 | 2 | 2 |
 
-Notes prompt, unanswered: "How are security events possible considering the risks the asset faces in its operating environment?"
+Notes: Doing business with other companies can raise the risk to data, because it opens more paths for that information to be exposed. Theft still matters, and it is a lower priority because the bank is in an area with a low crime rate.
 
 ## Sample risk matrix
 

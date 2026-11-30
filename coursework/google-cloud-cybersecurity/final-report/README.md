@@ -8,4 +8,4 @@ Skills demonstrated: writing an executive summary from an investigation record, 
 
 Completed as part of the Google Cloud Cybersecurity Certificate (Coursera).
 
-Completed work: to be added
+Completed work: The close-out includes an executive summary of the breach and the response that followed. Containment and eradication are isolating the compromised virtual machine, updating firewall rules, and correcting the storage bucket configuration. Recovery is restoring that virtual machine from a known trusted backup, securing the cloud resource configuration, and turning logging on. The report also includes two to four recommendations for Cymbal Retail's cloud security.

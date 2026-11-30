@@ -10,4 +10,4 @@ Skills demonstrated: pulling dates, people, and actions out of an alert, putting
 
 Completed as part of the Google Cloud Cybersecurity Certificate (Coursera).
 
-Completed work: to be added
+Completed work: The timeline slide is for a phishing incident on October 12, 2023. It places five events in order, and each event has a time and a one-line description.
