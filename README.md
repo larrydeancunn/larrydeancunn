@@ -29,10 +29,18 @@ My background combines federal security experience, enterprise healthcare IT, ha
 - Cisco CCNA
 - ISC2 Certified in Cybersecurity (CC)
 - AWS Certified Cloud Practitioner
-- Google Cybersecurity Professional Certificate
-- Microsoft Cybersecurity Analyst Professional Certificate
 
 Planned next: CySA+, SC-300, and AZ-500. See [cert-roadmap.md](cert-roadmap.md).
+
+## Professional Certificates (Coursera)
+
+- [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/ARLFFQN24GFV) (Apr 2025) · [Credly badge](https://www.credly.com/go/bbYIolDT)
+- [Google Cloud Cybersecurity Certificate](https://coursera.org/verify/professional-cert/PPGSGNV9K015) (Apr 2025)
+- [Microsoft Cybersecurity Analyst Professional Certificate](https://coursera.org/verify/professional-cert/FXRC2NVQPKOL) (Aug 2025)
+- [AWS Cloud Support Associate Professional Certificate](https://coursera.org/verify/professional-cert/3OBXQATQ6EGL) (Jul 2025)
+- [Google IT Support Professional Certificate](https://coursera.org/verify/professional-cert/WEYTUQUB2SH7) (Jun 2025) · [Credly badge](https://www.credly.com/go/7FIxrOVQ)
+- [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/XB1WVZIJ23ZD) (May 2025) · [Credly badge](https://www.credly.com/go/LWyAYQ91)
+- [Google AI Essentials](https://www.credly.com/go/0NE9igPz) (Jun 2025)
 
 ---
 
