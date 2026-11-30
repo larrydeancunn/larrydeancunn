@@ -12,5 +12,3 @@ Cymbal Bank and Cymbal Retail are course scenarios.
 | [Infrastructure as code with Terraform](iac-with-terraform/) | Terraform review for a Compute Engine instance and network |
 | [Compliance report review](compliance-report-review/) | NIST SP 800-53 gaps on cloud resources |
 | [Risk management policy update](risk-management-policy/) | Hybrid-cloud risk policy against NIST SP 800-53 |
-| [Update your resume](update-your-resume/) | Generic cloud-security resume practice; no personal details |
-| [Prepare for your job search](prepare-for-your-job-search/) | Mapping skills to entry-level roles; no employers or job ads |

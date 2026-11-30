@@ -26,11 +26,8 @@ My background combines federal security experience, enterprise healthcare IT, ha
 ## Certifications
 
 - CompTIA Security+
-- Cisco CCNA
 - ISC2 Certified in Cybersecurity (CC)
-- AWS Certified Cloud Practitioner
 - Google Cybersecurity Professional Certificate
-- Microsoft Cybersecurity Analyst Professional Certificate
 
 Planned next: CySA+, SC-300, and AZ-500. See [cert-roadmap.md](cert-roadmap.md).
 
@@ -64,8 +61,6 @@ Course write-ups below use the certificate programs' scenarios. Companies named 
 - [Infrastructure as code with Terraform](coursework/google-cloud-cybersecurity/iac-with-terraform/)
 - [Compliance report review](coursework/google-cloud-cybersecurity/compliance-report-review/)
 - [Risk management policy update](coursework/google-cloud-cybersecurity/risk-management-policy/)
-- [Update your resume](coursework/google-cloud-cybersecurity/update-your-resume/)
-- [Prepare for your job search](coursework/google-cloud-cybersecurity/prepare-for-your-job-search/)
 
 ### Threat intelligence
 
@@ -77,12 +72,7 @@ Course write-ups below use the certificate programs' scenarios. Companies named 
 - [Detection playbook template](detection-playbooks/TEMPLATE.md)
 - [SOC lab ticket format and example tickets](soc-lab/) (examples, not real incidents)
 
-### Home lab (placeholders)
-
-- [KQL](kql/)
-- [Identity and access](identity-access/) (Entra ID Conditional Access and Okta lifecycle)
-
-### Other repository
+### Projects
 
 - [Active Directory Enterprise Lab](https://github.com/larrydeancunn/Active-Directory-Enterprise-Lab)
 
@@ -104,17 +94,6 @@ Course write-ups below use the certificate programs' scenarios. Companies named 
 - SQL
 - KQL
 - Wireshark
-
----
-
-## Featured Projects Coming Soon
-
-- [Active Directory Enterprise Lab](https://github.com/larrydeancunn/Active-Directory-Enterprise-Lab)
-- Microsoft Sentinel SOC Lab
-- Splunk Detection Engineering Lab
-- AWS Security Lab
-- Python Security Automation
-- Incident Response Playbook
 
 ---
 
