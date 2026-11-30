@@ -29,10 +29,18 @@ My background combines federal security experience, enterprise healthcare IT, ha
 - Cisco CCNA
 - ISC2 Certified in Cybersecurity (CC)
 - AWS Certified Cloud Practitioner
-- Google Cybersecurity Professional Certificate
-- Microsoft Cybersecurity Analyst Professional Certificate
 
 Planned next: CySA+, SC-300, and AZ-500. See [cert-roadmap.md](cert-roadmap.md).
+
+## Professional Certificates (Coursera)
+
+- [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/ARLFFQN24GFV) (Apr 2025) · [Credly badge](https://www.credly.com/go/bbYIolDT)
+- [Google Cloud Cybersecurity Certificate](https://coursera.org/verify/professional-cert/PPGSGNV9K015) (Apr 2025)
+- [Microsoft Cybersecurity Analyst Professional Certificate](https://coursera.org/verify/professional-cert/FXRC2NVQPKOL) (Aug 2025)
+- [AWS Cloud Support Associate Professional Certificate](https://coursera.org/verify/professional-cert/3OBXQATQ6EGL) (Jul 2025)
+- [Google IT Support Professional Certificate](https://coursera.org/verify/professional-cert/WEYTUQUB2SH7) (Jun 2025) · [Credly badge](https://www.credly.com/go/7FIxrOVQ)
+- [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/XB1WVZIJ23ZD) (May 2025) · [Credly badge](https://www.credly.com/go/LWyAYQ91)
+- [Google AI Essentials](https://www.credly.com/go/0NE9igPz) (Jun 2025)
 
 ---
 
@@ -64,8 +72,6 @@ Course write-ups below use the certificate programs' scenarios. Companies named 
 - [Infrastructure as code with Terraform](coursework/google-cloud-cybersecurity/iac-with-terraform/)
 - [Compliance report review](coursework/google-cloud-cybersecurity/compliance-report-review/)
 - [Risk management policy update](coursework/google-cloud-cybersecurity/risk-management-policy/)
-- [Update your resume](coursework/google-cloud-cybersecurity/update-your-resume/)
-- [Prepare for your job search](coursework/google-cloud-cybersecurity/prepare-for-your-job-search/)
 
 ### Threat intelligence
 
@@ -77,12 +83,7 @@ Course write-ups below use the certificate programs' scenarios. Companies named 
 - [Detection playbook template](detection-playbooks/TEMPLATE.md)
 - [SOC lab ticket format and example tickets](soc-lab/) (examples, not real incidents)
 
-### Home lab (placeholders)
-
-- [KQL](kql/)
-- [Identity and access](identity-access/) (Entra ID Conditional Access and Okta lifecycle)
-
-### Other repository
+### Projects
 
 - [Active Directory Enterprise Lab](https://github.com/larrydeancunn/Active-Directory-Enterprise-Lab)
 
@@ -104,17 +105,6 @@ Course write-ups below use the certificate programs' scenarios. Companies named 
 - SQL
 - KQL
 - Wireshark
-
----
-
-## Featured Projects Coming Soon
-
-- [Active Directory Enterprise Lab](https://github.com/larrydeancunn/Active-Directory-Enterprise-Lab)
-- Microsoft Sentinel SOC Lab
-- Splunk Detection Engineering Lab
-- AWS Security Lab
-- Python Security Automation
-- Incident Response Playbook
 
 ---
 

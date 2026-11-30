@@ -1,11 +1,20 @@
 # Certification roadmap
 
-Current credentials and the next certifications planned for SOC analyst, identity, and cloud security roles. Items under Planned are not held yet.
+Completed credentials and the next certifications planned for SOC analyst, identity, and cloud security roles. Items under Planned are not held yet.
 
-## Current
+## Completed
 
 - CompTIA Security+
+- Cisco CCNA
 - ISC2 Certified in Cybersecurity (CC)
+- AWS Certified Cloud Practitioner
+- Google Cybersecurity Professional Certificate (Apr 2025)
+- Google Cloud Cybersecurity Certificate (Apr 2025)
+- Microsoft Cybersecurity Analyst Professional Certificate (Aug 2025)
+- AWS Cloud Support Associate Professional Certificate (Jul 2025)
+- Google IT Support Professional Certificate (Jun 2025)
+- Google Data Analytics Professional Certificate (May 2025)
+- Google AI Essentials (Jun 2025)
 
 ## Planned
 
@@ -13,4 +22,4 @@ Current credentials and the next certifications planned for SOC analyst, identit
 - Microsoft SC-300: Microsoft Identity and Access Administrator — planned
 - Microsoft AZ-500: Microsoft Azure Security Engineer Associate — planned
 
-The profile [README](README.md) also lists credentials already published there: Cisco CCNA, AWS Certified Cloud Practitioner, Google Cybersecurity Professional Certificate, and Microsoft Cybersecurity Analyst Professional Certificate. This roadmap does not add any certification beyond the current and planned items above.
+Verification links for the Coursera certificates are in the profile [README](README.md).
