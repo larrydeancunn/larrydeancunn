@@ -26,8 +26,11 @@ My background combines federal security experience, enterprise healthcare IT, ha
 ## Certifications
 
 - CompTIA Security+
+- Cisco CCNA
 - ISC2 Certified in Cybersecurity (CC)
+- AWS Certified Cloud Practitioner
 - Google Cybersecurity Professional Certificate
+- Microsoft Cybersecurity Analyst Professional Certificate
 
 Planned next: CySA+, SC-300, and AZ-500. See [cert-roadmap.md](cert-roadmap.md).
 
